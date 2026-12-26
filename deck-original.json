@@ -1,0 +1,1674 @@
+[
+  {
+    "id": 0,
+    "word": "Pipoca",
+    "banned": [
+      "milho",
+      "cinema",
+      "panela",
+      "manteiga",
+      "estourar"
+    ]
+  },
+  {
+    "id": 1,
+    "word": "Praia",
+    "banned": [
+      "areia",
+      "mar",
+      "sol",
+      "onda",
+      "férias"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "Bicicleta",
+    "banned": [
+      "pedal",
+      "roda",
+      "guidão",
+      "capacete",
+      "pedalar"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "Geladeira",
+    "banned": [
+      "frio",
+      "comida",
+      "cozinha",
+      "congelar",
+      "porta"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "Cachorro",
+    "banned": [
+      "latir",
+      "animal",
+      "pet",
+      "gato",
+      "coleira"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "Gato",
+    "banned": [
+      "miar",
+      "felino",
+      "animal",
+      "ronronar",
+      "pet"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "Chocolate",
+    "banned": [
+      "cacau",
+      "doce",
+      "barra",
+      "leite",
+      "bombom"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "Avião",
+    "banned": [
+      "voar",
+      "aeroporto",
+      "asa",
+      "piloto",
+      "viagem"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "Celular",
+    "banned": [
+      "telefone",
+      "tela",
+      "ligar",
+      "aplicativo",
+      "mensagem"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "Chuva",
+    "banned": [
+      "água",
+      "nuvem",
+      "guarda-chuva",
+      "molhado",
+      "tempestade"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "Pizza",
+    "banned": [
+      "queijo",
+      "massa",
+      "forno",
+      "calabresa",
+      "fatia"
+    ]
+  },
+  {
+    "id": 11,
+    "word": "Sorvete",
+    "banned": [
+      "gelado",
+      "casquinha",
+      "doce",
+      "sabor",
+      "creme"
+    ]
+  },
+  {
+    "id": 12,
+    "word": "Futebol",
+    "banned": [
+      "bola",
+      "gol",
+      "time",
+      "jogador",
+      "campo"
+    ]
+  },
+  {
+    "id": 13,
+    "word": "Escola",
+    "banned": [
+      "aluno",
+      "professor",
+      "aula",
+      "estudar",
+      "sala"
+    ]
+  },
+  {
+    "id": 14,
+    "word": "Livro",
+    "banned": [
+      "ler",
+      "página",
+      "história",
+      "capa",
+      "autor"
+    ]
+  },
+  {
+    "id": 15,
+    "word": "Computador",
+    "banned": [
+      "teclado",
+      "mouse",
+      "tela",
+      "internet",
+      "notebook"
+    ]
+  },
+  {
+    "id": 16,
+    "word": "Café",
+    "banned": [
+      "bebida",
+      "xícara",
+      "grão",
+      "manhã",
+      "cafeína"
+    ]
+  },
+  {
+    "id": 17,
+    "word": "Relógio",
+    "banned": [
+      "hora",
+      "tempo",
+      "pulso",
+      "ponteiro",
+      "minuto"
+    ]
+  },
+  {
+    "id": 18,
+    "word": "Óculos",
+    "banned": [
+      "lente",
+      "visão",
+      "rosto",
+      "enxergar",
+      "armação"
+    ]
+  },
+  {
+    "id": 19,
+    "word": "Dentista",
+    "banned": [
+      "dente",
+      "consultório",
+      "boca",
+      "cárie",
+      "tratamento"
+    ]
+  },
+  {
+    "id": 20,
+    "word": "Hospital",
+    "banned": [
+      "médico",
+      "doente",
+      "enfermeiro",
+      "saúde",
+      "emergência"
+    ]
+  },
+  {
+    "id": 21,
+    "word": "Aniversário",
+    "banned": [
+      "bolo",
+      "parabéns",
+      "idade",
+      "festa",
+      "presente"
+    ]
+  },
+  {
+    "id": 22,
+    "word": "Casamento",
+    "banned": [
+      "noiva",
+      "noivo",
+      "aliança",
+      "cerimônia",
+      "vestido"
+    ]
+  },
+  {
+    "id": 23,
+    "word": "Natal",
+    "banned": [
+      "dezembro",
+      "papai noel",
+      "árvore",
+      "presente",
+      "ceia"
+    ]
+  },
+  {
+    "id": 24,
+    "word": "Carnaval",
+    "banned": [
+      "fantasia",
+      "bloco",
+      "samba",
+      "fevereiro",
+      "folia"
+    ]
+  },
+  {
+    "id": 25,
+    "word": "Elevador",
+    "banned": [
+      "subir",
+      "descer",
+      "prédio",
+      "andar",
+      "botão"
+    ]
+  },
+  {
+    "id": 26,
+    "word": "Escada",
+    "banned": [
+      "degrau",
+      "subir",
+      "descer",
+      "altura",
+      "corrimão"
+    ]
+  },
+  {
+    "id": 27,
+    "word": "Espelho",
+    "banned": [
+      "reflexo",
+      "vidro",
+      "imagem",
+      "rosto",
+      "banheiro"
+    ]
+  },
+  {
+    "id": 28,
+    "word": "Guarda-chuva",
+    "banned": [
+      "chuva",
+      "abrir",
+      "molhar",
+      "proteção",
+      "cabo"
+    ]
+  },
+  {
+    "id": 29,
+    "word": "Travesseiro",
+    "banned": [
+      "dormir",
+      "cama",
+      "cabeça",
+      "macio",
+      "fronha"
+    ]
+  },
+  {
+    "id": 30,
+    "word": "Cobertor",
+    "banned": [
+      "frio",
+      "cama",
+      "dormir",
+      "aquecer",
+      "tecido"
+    ]
+  },
+  {
+    "id": 31,
+    "word": "Chave",
+    "banned": [
+      "porta",
+      "fechadura",
+      "abrir",
+      "trancar",
+      "metal"
+    ]
+  },
+  {
+    "id": 32,
+    "word": "Carteira",
+    "banned": [
+      "dinheiro",
+      "cartão",
+      "documento",
+      "bolso",
+      "couro"
+    ]
+  },
+  {
+    "id": 33,
+    "word": "Dinheiro",
+    "banned": [
+      "comprar",
+      "nota",
+      "moeda",
+      "banco",
+      "pagar"
+    ]
+  },
+  {
+    "id": 34,
+    "word": "Banco",
+    "banned": [
+      "dinheiro",
+      "conta",
+      "agência",
+      "saque",
+      "empréstimo"
+    ]
+  },
+  {
+    "id": 35,
+    "word": "Supermercado",
+    "banned": [
+      "compras",
+      "carrinho",
+      "comida",
+      "caixa",
+      "prateleira"
+    ]
+  },
+  {
+    "id": 36,
+    "word": "Restaurante",
+    "banned": [
+      "comida",
+      "garçom",
+      "mesa",
+      "cardápio",
+      "prato"
+    ]
+  },
+  {
+    "id": 37,
+    "word": "Cinema",
+    "banned": [
+      "filme",
+      "tela",
+      "pipoca",
+      "ingresso",
+      "sessão"
+    ]
+  },
+  {
+    "id": 38,
+    "word": "Teatro",
+    "banned": [
+      "palco",
+      "ator",
+      "peça",
+      "plateia",
+      "cortina"
+    ]
+  },
+  {
+    "id": 39,
+    "word": "Música",
+    "banned": [
+      "som",
+      "cantar",
+      "melodia",
+      "instrumento",
+      "ouvir"
+    ]
+  },
+  {
+    "id": 40,
+    "word": "Violão",
+    "banned": [
+      "corda",
+      "música",
+      "tocar",
+      "instrumento",
+      "acústico"
+    ]
+  },
+  {
+    "id": 41,
+    "word": "Bateria",
+    "banned": [
+      "tambor",
+      "baqueta",
+      "ritmo",
+      "música",
+      "instrumento"
+    ]
+  },
+  {
+    "id": 42,
+    "word": "Fotografia",
+    "banned": [
+      "câmera",
+      "imagem",
+      "foto",
+      "lente",
+      "retrato"
+    ]
+  },
+  {
+    "id": 43,
+    "word": "Internet",
+    "banned": [
+      "rede",
+      "site",
+      "online",
+      "wifi",
+      "navegar"
+    ]
+  },
+  {
+    "id": 44,
+    "word": "Senha",
+    "banned": [
+      "acesso",
+      "segredo",
+      "login",
+      "código",
+      "segurança"
+    ]
+  },
+  {
+    "id": 45,
+    "word": "Robô",
+    "banned": [
+      "máquina",
+      "automático",
+      "tecnologia",
+      "inteligência",
+      "metal"
+    ]
+  },
+  {
+    "id": 46,
+    "word": "Dinossauro",
+    "banned": [
+      "extinto",
+      "pré-história",
+      "fóssil",
+      "jurássico",
+      "gigante"
+    ]
+  },
+  {
+    "id": 47,
+    "word": "Vulcão",
+    "banned": [
+      "lava",
+      "erupção",
+      "montanha",
+      "fogo",
+      "cinzas"
+    ]
+  },
+  {
+    "id": 48,
+    "word": "Arco-íris",
+    "banned": [
+      "cores",
+      "chuva",
+      "sol",
+      "céu",
+      "sete"
+    ]
+  },
+  {
+    "id": 49,
+    "word": "Lua",
+    "banned": [
+      "noite",
+      "céu",
+      "terra",
+      "satélite",
+      "cheia"
+    ]
+  },
+  {
+    "id": 50,
+    "word": "Estrela",
+    "banned": [
+      "céu",
+      "noite",
+      "brilhar",
+      "sol",
+      "universo"
+    ]
+  },
+  {
+    "id": 51,
+    "word": "Planeta",
+    "banned": [
+      "terra",
+      "espaço",
+      "órbita",
+      "solar",
+      "redondo"
+    ]
+  },
+  {
+    "id": 52,
+    "word": "Astronauta",
+    "banned": [
+      "espaço",
+      "capacete",
+      "foguete",
+      "lua",
+      "NASA"
+    ]
+  },
+  {
+    "id": 53,
+    "word": "Foguete",
+    "banned": [
+      "lançamento",
+      "espaço",
+      "astronauta",
+      "voar",
+      "propulsão"
+    ]
+  },
+  {
+    "id": 54,
+    "word": "Borboleta",
+    "banned": [
+      "asa",
+      "inseto",
+      "lagarta",
+      "voar",
+      "colorida"
+    ]
+  },
+  {
+    "id": 55,
+    "word": "Abelha",
+    "banned": [
+      "mel",
+      "flor",
+      "ferroada",
+      "inseto",
+      "colmeia"
+    ]
+  },
+  {
+    "id": 56,
+    "word": "Formiga",
+    "banned": [
+      "inseto",
+      "pequena",
+      "colônia",
+      "doce",
+      "trabalhar"
+    ]
+  },
+  {
+    "id": 57,
+    "word": "Elefante",
+    "banned": [
+      "tromba",
+      "grande",
+      "animal",
+      "orelha",
+      "África"
+    ]
+  },
+  {
+    "id": 58,
+    "word": "Girafa",
+    "banned": [
+      "pescoço",
+      "alta",
+      "animal",
+      "manchas",
+      "África"
+    ]
+  },
+  {
+    "id": 59,
+    "word": "Leão",
+    "banned": [
+      "rei",
+      "selva",
+      "juba",
+      "animal",
+      "rugir"
+    ]
+  },
+  {
+    "id": 60,
+    "word": "Tubarão",
+    "banned": [
+      "mar",
+      "peixe",
+      "dente",
+      "oceano",
+      "ataque"
+    ]
+  },
+  {
+    "id": 61,
+    "word": "Golfinho",
+    "banned": [
+      "mar",
+      "inteligente",
+      "nadar",
+      "oceano",
+      "saltar"
+    ]
+  },
+  {
+    "id": 62,
+    "word": "Tartaruga",
+    "banned": [
+      "casco",
+      "lenta",
+      "réptil",
+      "mar",
+      "animal"
+    ]
+  },
+  {
+    "id": 63,
+    "word": "Camaleão",
+    "banned": [
+      "cor",
+      "mudar",
+      "lagarto",
+      "camuflagem",
+      "língua"
+    ]
+  },
+  {
+    "id": 64,
+    "word": "Cacto",
+    "banned": [
+      "espinho",
+      "deserto",
+      "planta",
+      "seco",
+      "água"
+    ]
+  },
+  {
+    "id": 65,
+    "word": "Girassol",
+    "banned": [
+      "flor",
+      "amarelo",
+      "sol",
+      "semente",
+      "planta"
+    ]
+  },
+  {
+    "id": 66,
+    "word": "Rosa",
+    "banned": [
+      "flor",
+      "espinho",
+      "vermelho",
+      "buquê",
+      "perfume"
+    ]
+  },
+  {
+    "id": 67,
+    "word": "Banana",
+    "banned": [
+      "fruta",
+      "amarela",
+      "casca",
+      "macaco",
+      "vitamina"
+    ]
+  },
+  {
+    "id": 68,
+    "word": "Morango",
+    "banned": [
+      "vermelho",
+      "fruta",
+      "doce",
+      "semente",
+      "chantilly"
+    ]
+  },
+  {
+    "id": 69,
+    "word": "Abacaxi",
+    "banned": [
+      "fruta",
+      "coroa",
+      "casca",
+      "amarelo",
+      "ácido"
+    ]
+  },
+  {
+    "id": 70,
+    "word": "Melancia",
+    "banned": [
+      "fruta",
+      "verde",
+      "vermelha",
+      "semente",
+      "verão"
+    ]
+  },
+  {
+    "id": 71,
+    "word": "Hambúrguer",
+    "banned": [
+      "pão",
+      "carne",
+      "queijo",
+      "lanche",
+      "fast-food"
+    ]
+  },
+  {
+    "id": 72,
+    "word": "Batata frita",
+    "banned": [
+      "óleo",
+      "salgada",
+      "crocante",
+      "lanche",
+      "porção"
+    ]
+  },
+  {
+    "id": 73,
+    "word": "Macarrão",
+    "banned": [
+      "massa",
+      "molho",
+      "italiano",
+      "espaguete",
+      "cozinhar"
+    ]
+  },
+  {
+    "id": 74,
+    "word": "Arroz",
+    "banned": [
+      "branco",
+      "grão",
+      "feijão",
+      "comida",
+      "panela"
+    ]
+  },
+  {
+    "id": 75,
+    "word": "Feijão",
+    "banned": [
+      "arroz",
+      "grão",
+      "preto",
+      "caldo",
+      "panela"
+    ]
+  },
+  {
+    "id": 76,
+    "word": "Pão",
+    "banned": [
+      "padaria",
+      "farinha",
+      "forno",
+      "café",
+      "manteiga"
+    ]
+  },
+  {
+    "id": 77,
+    "word": "Bolo",
+    "banned": [
+      "aniversário",
+      "doce",
+      "forno",
+      "fatia",
+      "cobertura"
+    ]
+  },
+  {
+    "id": 78,
+    "word": "Panqueca",
+    "banned": [
+      "massa",
+      "frigideira",
+      "recheio",
+      "café",
+      "redonda"
+    ]
+  },
+  {
+    "id": 79,
+    "word": "Churrasco",
+    "banned": [
+      "carne",
+      "brasa",
+      "carvão",
+      "espeto",
+      "domingo"
+    ]
+  },
+  {
+    "id": 80,
+    "word": "Viagem",
+    "banned": [
+      "mala",
+      "férias",
+      "avião",
+      "passeio",
+      "destino"
+    ]
+  },
+  {
+    "id": 81,
+    "word": "Hotel",
+    "banned": [
+      "quarto",
+      "hospedagem",
+      "viagem",
+      "recepção",
+      "cama"
+    ]
+  },
+  {
+    "id": 82,
+    "word": "Mochila",
+    "banned": [
+      "costas",
+      "bolsa",
+      "escola",
+      "viagem",
+      "alça"
+    ]
+  },
+  {
+    "id": 83,
+    "word": "Ônibus",
+    "banned": [
+      "transporte",
+      "motorista",
+      "ponto",
+      "passageiro",
+      "rodas"
+    ]
+  },
+  {
+    "id": 84,
+    "word": "Metrô",
+    "banned": [
+      "trem",
+      "estação",
+      "subterrâneo",
+      "trilho",
+      "transporte"
+    ]
+  },
+  {
+    "id": 85,
+    "word": "Carro",
+    "banned": [
+      "volante",
+      "motor",
+      "rodas",
+      "dirigir",
+      "veículo"
+    ]
+  },
+  {
+    "id": 86,
+    "word": "Moto",
+    "banned": [
+      "capacete",
+      "duas rodas",
+      "motor",
+      "acelerar",
+      "piloto"
+    ]
+  },
+  {
+    "id": 87,
+    "word": "Semáforo",
+    "banned": [
+      "trânsito",
+      "vermelho",
+      "verde",
+      "amarelo",
+      "cruzamento"
+    ]
+  },
+  {
+    "id": 88,
+    "word": "Ponte",
+    "banned": [
+      "rio",
+      "atravessar",
+      "estrada",
+      "ligar",
+      "estrutura"
+    ]
+  },
+  {
+    "id": 89,
+    "word": "Castelo",
+    "banned": [
+      "rei",
+      "rainha",
+      "torre",
+      "medieval",
+      "fortaleza"
+    ]
+  },
+  {
+    "id": 90,
+    "word": "Pirata",
+    "banned": [
+      "navio",
+      "tesouro",
+      "olho",
+      "mar",
+      "espada"
+    ]
+  },
+  {
+    "id": 91,
+    "word": "Detetive",
+    "banned": [
+      "mistério",
+      "investigar",
+      "pista",
+      "crime",
+      "lupa"
+    ]
+  },
+  {
+    "id": 92,
+    "word": "Mágico",
+    "banned": [
+      "truque",
+      "cartola",
+      "coelho",
+      "ilusão",
+      "varinha"
+    ]
+  },
+  {
+    "id": 93,
+    "word": "Super-herói",
+    "banned": [
+      "poder",
+      "capa",
+      "salvar",
+      "vilão",
+      "quadrinhos"
+    ]
+  },
+  {
+    "id": 94,
+    "word": "Fantasma",
+    "banned": [
+      "assombração",
+      "espírito",
+      "medo",
+      "branco",
+      "invisível"
+    ]
+  },
+  {
+    "id": 95,
+    "word": "Dragão",
+    "banned": [
+      "fogo",
+      "asas",
+      "monstro",
+      "lenda",
+      "voar"
+    ]
+  },
+  {
+    "id": 96,
+    "word": "Unicórnio",
+    "banned": [
+      "chifre",
+      "cavalo",
+      "mágico",
+      "arco-íris",
+      "fantasia"
+    ]
+  },
+  {
+    "id": 97,
+    "word": "Tesouro",
+    "banned": [
+      "ouro",
+      "baú",
+      "pirata",
+      "riqueza",
+      "escondido"
+    ]
+  },
+  {
+    "id": 98,
+    "word": "Labirinto",
+    "banned": [
+      "caminho",
+      "saída",
+      "perdido",
+      "paredes",
+      "entrada"
+    ]
+  },
+  {
+    "id": 99,
+    "word": "Quebra-cabeça",
+    "banned": [
+      "peças",
+      "montar",
+      "imagem",
+      "encaixar",
+      "jogo"
+    ]
+  },
+  {
+    "id": 100,
+    "word": "Xadrez",
+    "banned": [
+      "rei",
+      "rainha",
+      "tabuleiro",
+      "peão",
+      "estratégia"
+    ]
+  },
+  {
+    "id": 101,
+    "word": "Dominó",
+    "banned": [
+      "peças",
+      "pontos",
+      "jogo",
+      "mesa",
+      "dupla"
+    ]
+  },
+  {
+    "id": 102,
+    "word": "Videogame",
+    "banned": [
+      "controle",
+      "jogar",
+      "console",
+      "tela",
+      "fase"
+    ]
+  },
+  {
+    "id": 103,
+    "word": "Controle remoto",
+    "banned": [
+      "televisão",
+      "botão",
+      "canal",
+      "pilha",
+      "distância"
+    ]
+  },
+  {
+    "id": 104,
+    "word": "Televisão",
+    "banned": [
+      "tela",
+      "canal",
+      "assistir",
+      "controle",
+      "programa"
+    ]
+  },
+  {
+    "id": 105,
+    "word": "Microfone",
+    "banned": [
+      "cantar",
+      "voz",
+      "som",
+      "palco",
+      "gravar"
+    ]
+  },
+  {
+    "id": 106,
+    "word": "Fone de ouvido",
+    "banned": [
+      "orelha",
+      "música",
+      "escutar",
+      "som",
+      "bluetooth"
+    ]
+  },
+  {
+    "id": 107,
+    "word": "Câmera",
+    "banned": [
+      "foto",
+      "lente",
+      "imagem",
+      "filmar",
+      "flash"
+    ]
+  },
+  {
+    "id": 108,
+    "word": "Impressora",
+    "banned": [
+      "papel",
+      "tinta",
+      "imprimir",
+      "documento",
+      "computador"
+    ]
+  },
+  {
+    "id": 109,
+    "word": "Tesoura",
+    "banned": [
+      "cortar",
+      "papel",
+      "lâmina",
+      "cabelo",
+      "metal"
+    ]
+  },
+  {
+    "id": 110,
+    "word": "Cola",
+    "banned": [
+      "grudar",
+      "papel",
+      "adesivo",
+      "escola",
+      "unir"
+    ]
+  },
+  {
+    "id": 111,
+    "word": "Lápis",
+    "banned": [
+      "escrever",
+      "grafite",
+      "borracha",
+      "ponta",
+      "desenho"
+    ]
+  },
+  {
+    "id": 112,
+    "word": "Caneta",
+    "banned": [
+      "escrever",
+      "tinta",
+      "papel",
+      "tampa",
+      "azul"
+    ]
+  },
+  {
+    "id": 113,
+    "word": "Borracha",
+    "banned": [
+      "apagar",
+      "lápis",
+      "escola",
+      "erro",
+      "papel"
+    ]
+  },
+  {
+    "id": 114,
+    "word": "Janela",
+    "banned": [
+      "vidro",
+      "abrir",
+      "parede",
+      "vento",
+      "cortina"
+    ]
+  },
+  {
+    "id": 115,
+    "word": "Porta",
+    "banned": [
+      "abrir",
+      "fechar",
+      "chave",
+      "entrada",
+      "maçaneta"
+    ]
+  },
+  {
+    "id": 116,
+    "word": "Sofá",
+    "banned": [
+      "sentar",
+      "sala",
+      "almofada",
+      "confortável",
+      "móvel"
+    ]
+  },
+  {
+    "id": 117,
+    "word": "Mesa",
+    "banned": [
+      "cadeira",
+      "comer",
+      "móvel",
+      "perna",
+      "tampo"
+    ]
+  },
+  {
+    "id": 118,
+    "word": "Cadeira",
+    "banned": [
+      "sentar",
+      "encosto",
+      "mesa",
+      "perna",
+      "móvel"
+    ]
+  },
+  {
+    "id": 119,
+    "word": "Ventilador",
+    "banned": [
+      "vento",
+      "calor",
+      "ar",
+      "hélice",
+      "ligar"
+    ]
+  },
+  {
+    "id": 120,
+    "word": "Ar-condicionado",
+    "banned": [
+      "frio",
+      "temperatura",
+      "calor",
+      "controle",
+      "ambiente"
+    ]
+  },
+  {
+    "id": 121,
+    "word": "Piscina",
+    "banned": [
+      "água",
+      "nadar",
+      "cloro",
+      "mergulhar",
+      "verão"
+    ]
+  },
+  {
+    "id": 122,
+    "word": "Academia",
+    "banned": [
+      "exercício",
+      "musculação",
+      "peso",
+      "treinar",
+      "esteira"
+    ]
+  },
+  {
+    "id": 123,
+    "word": "Corrida",
+    "banned": [
+      "correr",
+      "rápido",
+      "atleta",
+      "maratona",
+      "esporte"
+    ]
+  },
+  {
+    "id": 124,
+    "word": "Dança",
+    "banned": [
+      "música",
+      "movimento",
+      "ritmo",
+      "corpo",
+      "passos"
+    ]
+  },
+  {
+    "id": 125,
+    "word": "Yoga",
+    "banned": [
+      "postura",
+      "alongamento",
+      "meditação",
+      "exercício",
+      "respirar"
+    ]
+  },
+  {
+    "id": 126,
+    "word": "Meditação",
+    "banned": [
+      "silêncio",
+      "respirar",
+      "mente",
+      "relaxar",
+      "concentrar"
+    ]
+  },
+  {
+    "id": 127,
+    "word": "Sono",
+    "banned": [
+      "dormir",
+      "noite",
+      "cama",
+      "cansaço",
+      "descansar"
+    ]
+  },
+  {
+    "id": 128,
+    "word": "Sonho",
+    "banned": [
+      "dormir",
+      "imaginar",
+      "noite",
+      "pesadelo",
+      "mente"
+    ]
+  },
+  {
+    "id": 129,
+    "word": "Riso",
+    "banned": [
+      "engraçado",
+      "piada",
+      "gargalhada",
+      "feliz",
+      "humor"
+    ]
+  },
+  {
+    "id": 130,
+    "word": "Surpresa",
+    "banned": [
+      "inesperado",
+      "presente",
+      "espanto",
+      "segredo",
+      "festa"
+    ]
+  },
+  {
+    "id": 131,
+    "word": "Segredo",
+    "banned": [
+      "esconder",
+      "contar",
+      "confiança",
+      "mistério",
+      "silêncio"
+    ]
+  },
+  {
+    "id": 132,
+    "word": "Mentira",
+    "banned": [
+      "verdade",
+      "enganar",
+      "falso",
+      "contar",
+      "esconder"
+    ]
+  },
+  {
+    "id": 133,
+    "word": "Verdade",
+    "banned": [
+      "mentira",
+      "real",
+      "fato",
+      "honesto",
+      "correto"
+    ]
+  },
+  {
+    "id": 134,
+    "word": "Amizade",
+    "banned": [
+      "amigo",
+      "companheiro",
+      "confiança",
+      "carinho",
+      "grupo"
+    ]
+  },
+  {
+    "id": 135,
+    "word": "Família",
+    "banned": [
+      "pai",
+      "mãe",
+      "filhos",
+      "parentes",
+      "casa"
+    ]
+  },
+  {
+    "id": 136,
+    "word": "Amor",
+    "banned": [
+      "coração",
+      "paixão",
+      "casal",
+      "sentimento",
+      "romance"
+    ]
+  },
+  {
+    "id": 137,
+    "word": "Saudade",
+    "banned": [
+      "sentir",
+      "falta",
+      "distância",
+      "lembrança",
+      "ausência"
+    ]
+  },
+  {
+    "id": 138,
+    "word": "Coragem",
+    "banned": [
+      "medo",
+      "enfrentar",
+      "valente",
+      "risco",
+      "ousadia"
+    ]
+  },
+  {
+    "id": 139,
+    "word": "Paciência",
+    "banned": [
+      "esperar",
+      "calma",
+      "tempo",
+      "tranquilidade",
+      "irritação"
+    ]
+  },
+  {
+    "id": 140,
+    "word": "Sorte",
+    "banned": [
+      "azar",
+      "acaso",
+      "ganhar",
+      "fortuna",
+      "trevo"
+    ]
+  },
+  {
+    "id": 141,
+    "word": "Azar",
+    "banned": [
+      "sorte",
+      "ruim",
+      "acontecer",
+      "azarado",
+      "acaso"
+    ]
+  },
+  {
+    "id": 142,
+    "word": "Férias",
+    "banned": [
+      "descanso",
+      "viagem",
+      "trabalho",
+      "praia",
+      "escola"
+    ]
+  },
+  {
+    "id": 143,
+    "word": "Trabalho",
+    "banned": [
+      "emprego",
+      "escritório",
+      "salário",
+      "profissão",
+      "chefe"
+    ]
+  },
+  {
+    "id": 144,
+    "word": "Reunião",
+    "banned": [
+      "pessoas",
+      "conversa",
+      "trabalho",
+      "agenda",
+      "equipe"
+    ]
+  },
+  {
+    "id": 145,
+    "word": "Entrevista",
+    "banned": [
+      "pergunta",
+      "emprego",
+      "resposta",
+      "candidato",
+      "conversa"
+    ]
+  },
+  {
+    "id": 146,
+    "word": "Notícia",
+    "banned": [
+      "jornal",
+      "informação",
+      "televisão",
+      "acontecimento",
+      "manchete"
+    ]
+  },
+  {
+    "id": 147,
+    "word": "Mapa",
+    "banned": [
+      "localização",
+      "caminho",
+      "país",
+      "rota",
+      "geografia"
+    ]
+  },
+  {
+    "id": 148,
+    "word": "Bússola",
+    "banned": [
+      "norte",
+      "direção",
+      "agulha",
+      "orientação",
+      "mapa"
+    ]
+  },
+  {
+    "id": 149,
+    "word": "Calendário",
+    "banned": [
+      "data",
+      "mês",
+      "ano",
+      "dia",
+      "agenda"
+    ]
+  },
+  {
+    "id": 150,
+    "word": "Feriado",
+    "banned": [
+      "folga",
+      "descanso",
+      "data",
+      "comemoração",
+      "trabalho"
+    ]
+  },
+  {
+    "id": 151,
+    "word": "Aeroporto",
+    "banned": [
+      "avião",
+      "embarque",
+      "voo",
+      "viagem",
+      "pista"
+    ]
+  }
+]
